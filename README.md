@@ -1,6 +1,12 @@
 # LOKI STUDYFLOW
 *Plan Better. Focus Deeper. Achieve More.* — Created by LOKESH B  <LB/>
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?logo=netlify&logoColor=white)](https://loki-studyflow.netlify.app)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/289c99e8-5431-4994-a682-adf66752fca8/deploy-status)](https://app.netlify.com/projects/loki-studyflow/deploys)
+
+🌐 **Live Website:** https://loki-studyflow.netlify.app
+
+
 A student productivity dashboard in a single self-contained file (HTML + CSS + vanilla JS, no backend, no external libraries).
 
 ## Run
