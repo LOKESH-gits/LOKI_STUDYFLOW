@@ -6,8 +6,23 @@
 
 🌐 **Live Website:** https://loki-studyflow.netlify.app
 
-
 A student productivity dashboard in a single self-contained file (HTML + CSS + vanilla JS, no backend, no external libraries).
+
+## Screenshots
+
+Explore the real LOKI STUDYFLOW interface. These screenshots show the live application's dashboard, task workflow, calendar, and focus tools.
+
+### Overview Dashboard
+![LOKI STUDYFLOW — Overview Dashboard](assets/screenshots/overview.jpg)
+
+### Task Management
+![LOKI STUDYFLOW — Task Management](assets/screenshots/tasks.jpg)
+
+### Calendar & Deadlines
+![LOKI STUDYFLOW — Calendar](assets/screenshots/calendar.jpg)
+
+### Focus Lab
+![LOKI STUDYFLOW — Focus Lab](assets/screenshots/focus-lab.jpg)
 
 ## Run
 - Open `index.html` in any modern browser, or
